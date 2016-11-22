@@ -1,3 +1,10 @@
+# Using OpenID X509 ID Tokens
+
+## JavaScript interface
+
+```javascript
+hwcrypto.authenticate(nonce); // returns a Promise
+```
 
 ## Sample usage session
 * User navigates to a secure origin, `https://foobar.example.com/site/`
