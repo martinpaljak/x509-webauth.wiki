@@ -1,4 +1,4 @@
-* for background reading, see https://github.com/martinpaljak/x509-webauth/wiki/WebAuth
+* For background reading, see https://github.com/martinpaljak/x509-webauth/wiki/WebAuth
 * NB! This will be formatted to RFC 2629, to be submitted to OIDF as Implementer's Draft
 
 ## Abstract
@@ -6,7 +6,7 @@ Most eID smart cards in European Union and elsewhere make use of a PKI with X509
 
 An alternative client authentication scheme is proposed for X509 certificates, building upon the well established [OpenID Connect specification](http://openid.net/specs/openid-connect-core-1_0.html#IDToken) for the token format and the emerging [WebExtensions specification](https://wiki.mozilla.org/WebExtensions) with [Native Messaging](https://wiki.mozilla.org/WebExtensions/Native_Messaging) to implement support in browsers. Alternatively, local applications can be used as authentication agents generating the tokens and communicated with via localhost services or URL handlers (on mobile devices).
 
-This specification defines the X509 ID token JWT profile, to be used by compatible User-Agents or local IdP-s.
+This specification defines the X509 ID token JWT profile, to be used by compatible User-Agents or local IdP-s. Companion specifications define the JavaScript browser interface and other transport mechanisms.
 
 ### Calling on `https://foobar.example.com/site/`
 ```js
