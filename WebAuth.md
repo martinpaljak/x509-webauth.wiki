@@ -15,10 +15,6 @@ This does make the server-side a bit more complex, but also more transparent, as
 
 The outcome of this effort will be a JavaScript library/API for website developers to call, to get browser extension generated [JWT ID tokens](http://openid.net/specs/openid-connect-core-1_0.html#IDToken), signed by PKI eID smart cards with X509 certificates. Similar tokens could be issued by a locally running [self-hosted OpenID Connect provider](http://openid.net/specs/openid-connect-core-1_0.html#SelfIssued)
 
-
-## Specification work
-* https://github.com/open-eid/hwcrypto.js/wiki/Authentication
-
 ## Links
 * http://www.browserauth.net/
 * OpenID Connect core spec
