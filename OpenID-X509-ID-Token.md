@@ -1,7 +1,6 @@
-# OpenID X509 ID Token (JWT)
 * for discussion, please use https://github.com/open-eid/hwcrypto.js/issues/27
 * for background reading, see https://github.com/martinpaljak/x509-webauth/wiki/WebAuth
-* this will be formatted to RFC 2629
+* NB! This will be formatted to RFC 2629
 
 ## Abstract
 Most eID smart cards in European Union and elsewhere make use of a PKI with X509 certificates. User authentication with these cards is traditionally implemented via browser-facilitated TLS Client Certificate Authentication. This functionality it not always available, feasible or [convenient for the user](http://www.browserauth.net/tls-client-authentication).
