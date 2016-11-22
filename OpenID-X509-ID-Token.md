@@ -59,8 +59,3 @@ hwcrypto.authenticate('NONCEVALUE'); // returns a Promise
 * Implementations SHOULD follow CCA UX:
   * asking for permission before sending authentication
   * keeping a mapping of "remembered sites"
-
-
-# TODO
-* RFC 2629 for the token description, to be submitted to OIDF as Implementer's Draft
-* postMessage interface description for WebExtensions
