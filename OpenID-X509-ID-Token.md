@@ -8,7 +8,9 @@ An alternative client authentication scheme is proposed for X509 certificates, b
 
 This specification defines the X509 ID token JWT profile, to be used by compatible User-Agents or local IdP-s. Companion specifications define the JavaScript browser interface and other transport mechanisms.
 
-### Calling on `https://foobar.example.com/site/`
+### Requesting a X509 ID Token
+Calling on `https://foobar.example.com/site/`:
+
 ```js
 hwcrypto.authenticate('NONCEVALUE'); // returns a Promise
                                      // that resolves to an ID token
