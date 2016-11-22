@@ -1,3 +1,5 @@
+This is the background story. For a better understanding, read also the [developer tutorial](https://github.com/martinpaljak/x509-webauth/wiki/Tutorial) and [OpenID X509 ID Token specification](https://github.com/martinpaljak/x509-webauth/wiki/OpenID-X509-ID-Token) 
+
 ## Background
 For various reasons (poor UX, resistance from browser vendors, lack of support on mobile platforms, [server configuration complexity](https://eprint.iacr.org/2013/538.pdf) etc) using TLS CCA (Client Certificate Authentication) for end-user authentication with eID smart cards is not feasible in the long run, even if this type of session establishment has desirable security properties (like implicit MITM protection via mutual authentication).
 
