@@ -16,3 +16,14 @@ The outcome of this effort will be a JavaScript library/API for website develope
 
 ## Specification work
 * https://github.com/open-eid/hwcrypto.js/wiki/Authentication
+
+## Links
+* http://www.browserauth.net/
+* OpenID Connect core spec
+  * http://openid.net/specs/openid-connect-core-1_0.html#IDToken
+  * http://openid.net/specs/openid-connect-core-1_0.html#SelfIssued
+* http://webpki.org/papers/PKI/webauth.pdf
+* [RFC 7519](https://tools.ietf.org/html/rfc7519)
+* [RFC 7800](https://tools.ietf.org/html/rfc7800)
+* https://www.w3.org/2012/webcrypto/webcrypto-next-workshop/papers/webcrypto2014_submission_8.pdf
+* https://firebase.google.com/docs/auth/admin/verify-id-tokens
