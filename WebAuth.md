@@ -20,7 +20,9 @@ This does make the server-side a bit more complex, but also more transparent, as
 The outcome of this effort will be a JavaScript library/API for website developers to call, to get browser extension generated [JWT ID tokens](http://openid.net/specs/openid-connect-core-1_0.html#IDToken), signed by PKI eID smart cards with X509 certificates. Similar tokens could be issued by a locally running [self-hosted OpenID Connect provider](http://openid.net/specs/openid-connect-core-1_0.html#SelfIssued)
 
 ## Use in Estonia
-The scheme has comparable security to Mobile-ID authentication, with similar challenges ([proper session management](https://www.owasp.org/index.php/Session_Management_Cheat_Sheet))
+The scheme has comparable security to Mobile-ID authentication, with similar challenges ([proper session management](https://www.owasp.org/index.php/Session_Management_Cheat_Sheet)). Usability is even better, because does not require matching of the control code and the token by definition includes values to be generated and checked by the RP (unlike the DigiDocService interface for Mobile-ID).
+
+In fact, the same token format ~~could~~ should be used for Mobile-ID.
 
 ## Links
 * http://www.browserauth.net/
