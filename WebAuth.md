@@ -1,5 +1,8 @@
 This is the background story. For a better understanding, read also the [developer tutorial](https://github.com/martinpaljak/x509-webauth/wiki/Tutorial) and [OpenID X509 ID Token specification](https://github.com/martinpaljak/x509-webauth/wiki/OpenID-X509-ID-Token) 
 
+## TL;DR
+The purpose of this effort is to define a **challenge-response authentication** mechanism for PKI (X509) solutions, with a **standardized token format** for transporting the claim and a **standard API for website developers** to request for that authentication token.
+
 ## Background
 For various reasons (poor UX, resistance from browser vendors, lack of support on mobile platforms, [server configuration complexity](https://eprint.iacr.org/2013/538.pdf) etc) using TLS CCA (Client Certificate Authentication) for end-user authentication with eID smart cards is not feasible in the long run, even if this type of session establishment has desirable security properties (like implicit MITM protection via mutual authentication).
 
@@ -9,9 +12,10 @@ Having simple, web-scale implementations means omitting overly complex architect
 
 Much like the situation with online signature schemes is a messy, fragmented zoo (retired Java applets, ActiveX components, NPAPI plugins, native messaging extensions, localhost services etc, all with different interfaces on different platforms) there do exist implementations right now that implement some sort of authentication capabilities, but there is no visible standardisation effort.
 
-Thus it seems sensible to define an authentication scheme that relies on client-side capability of providing JWT ID tokens with authentication information to websites, and to define requirements for client and server side implementations.
+Thus it seems sensible to define a challenge-response authentication scheme that relies on client-side capability of providing JWT ID tokens with authentication information to websites, and to define requirements for client-side and server-side implementations.
 
-This does make the server-side a bit more complex, but also more transparent, as the authentication step is also more explicit than with TLS, which is often implemented implicitly in an off-loading appliance and not in the application itself.
+This does make the server-side a bit more complex, but also more transparent, as the authentication step is more explicit than with TLS, which is often implemented implicitly in an off-loading appliance and not in the application domain itself.
+
 
 The outcome of this effort will be a JavaScript library/API for website developers to call, to get browser extension generated [JWT ID tokens](http://openid.net/specs/openid-connect-core-1_0.html#IDToken), signed by PKI eID smart cards with X509 certificates. Similar tokens could be issued by a locally running [self-hosted OpenID Connect provider](http://openid.net/specs/openid-connect-core-1_0.html#SelfIssued)
 
