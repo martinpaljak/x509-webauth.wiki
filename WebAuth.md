@@ -1,7 +1,7 @@
 This is the background story. For a better understanding, read also the [developer tutorial](https://github.com/martinpaljak/x509-webauth/wiki/Tutorial) and [OpenID X509 ID Token specification](https://github.com/martinpaljak/x509-webauth/wiki/OpenID-X509-ID-Token) 
 
 ## TL;DR
-The purpose of this effort is to define a simple **challenge-response authentication** mechanism for PKI (X509) solutions, with a **standardized token format** for transporting the claim and a **standard API for website developers** to request for that authentication token, to overcome a set of issues present with client certificate authentication in the web context.
+The purpose of this effort is to define a simple **challenge-response authentication** mechanism for PKI (X509) roll-outs, with a **standardized token format** for transporting the claim and a **standard API for website developers** to request for that authentication token, to overcome a set of issues present with client certificate authentication in the web context.
 
 ## Background
 For various reasons ([poor UX](http://www.browserauth.net/tls-client-authentication), ignorance from browser vendors, missing support on mobile platforms, [server configuration complexity](https://eprint.iacr.org/2013/538.pdf) etc) using TLS CCA (Client Certificate Authentication) for end-user authentication with eID smart cards is not feasible in the long run, even if this type of session establishment has desirable security properties (like implicit MITM protection via mutual authentication).
