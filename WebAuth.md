@@ -34,3 +34,5 @@ In fact, the same token format ~~could~~ should be used for Mobile-ID.
 * [RFC 7800](https://tools.ietf.org/html/rfc7800)
 * https://www.w3.org/2012/webcrypto/webcrypto-next-workshop/papers/webcrypto2014_submission_8.pdf
 * https://firebase.google.com/docs/auth/admin/verify-id-tokens
+* FIDO AKA WebAuthentication https://www.w3.org/TR/webauthn/
+* WebSec Hardware Based Secure Services features https://rawgit.com/w3c/websec/gh-pages/hbss.html
