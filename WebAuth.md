@@ -36,3 +36,4 @@ In fact, the same token format ~~could~~ should be used for Mobile-ID.
 * https://firebase.google.com/docs/auth/admin/verify-id-tokens
 * FIDO AKA WebAuthentication https://www.w3.org/TR/webauthn/
 * WebSec Hardware Based Secure Services features https://rawgit.com/w3c/websec/gh-pages/hbss.html
+  * But see https://poulpita.com/2016/11/28/is-hardware-based-secure-web-services-a-lost-quest-no-well/
