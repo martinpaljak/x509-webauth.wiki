@@ -25,7 +25,8 @@ hwcrypto.authenticate('NONCEVALUE'); // returns a Promise
 ### Sample token
 * Token format is based on [OpenID Connect ID Token](http://openid.net/specs/openid-connect-core-1_0.html#IDToken) with refinements in header fields and allowed semantics of the token fields. All fields required by ID Token are present for compatibility, but the interpretation of the fields differs.
 * The main value of the token is the combination of `x5c` + `aud` + `nonce` + signature; `iat`, `exp`, `iss` and `sub` provide additional filtering capabilities and are only present for compatibility with OpenID ID Token
-* For debugging: http://kjur.github.io/jsjws/sample_verify2.html
+* For debugging: https://jwt.io http://kjur.github.io/jsjws/sample_verify2.html
+* Sample token: https://martinpaljak.net/jwt.txt 
 
 #### Header:
 ```json
