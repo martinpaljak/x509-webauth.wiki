@@ -24,6 +24,30 @@ The scheme has comparable security to Mobile-ID authentication, with similar cha
 
 In fact, the same token format ~~could~~ should be used for Mobile-ID.
 
+## Other protocols
+Challenge-response, based on PKI, with various "assertion serialisation formats".
+
+### Mobile ID
+ * Overview http://sk-eid.github.io/dds-documentation/api/api_docs/#authentication-api
+ * Request http://sk-eid.github.io/dds-documentation/api/api_docs/#query
+ * Response http://sk-eid.github.io/dds-documentation/api/api_docs/#response_1
+ * Origin-binding is done by end user based on a 4 digit checksum (ChallengeID) and contractual relations
+ * TL;DR: RP gives up to 10 bytes of randomness, TTP adds another 10 and returns the combined challenge to RP. Successful authentication token is the combined "nonce" wrapped in an almost-standard RSA (PKCS#1) or ECDSA signature. Verification is the verification of signature and nonce + certificate checks
+
+### Smart ID
+ * Request https://github.com/SK-EID/smart-id-documentation#444-authentication-request-parameters
+ * Response https://github.com/SK-EID/smart-id-documentation#464-response-structure
+ * Verification procedure https://github.com/SK-EID/smart-id-documentation#61-authentication-protocol
+ * Origin binding is done by end user based on a 4 digit checksum calculated based on input nonce
+ * TL;DR: take at least 64 bytes of random data and "cast to a SHA-2" nonce. Successful token is PKCS#1 signature in the form of shaXXXWithRSAEncryption. Verification is the verification of the nonce in the signature + certificate checks
+
+### WebAuthentication (FIDO)
+ * Request https://www.w3.org/TR/webauthn/#sec-client-data and https://www.w3.org/TR/webauthn/#op-get-assertion
+ * Response https://www.w3.org/TR/webauthn/#authenticatorassertionresponse
+ * Verification procedure: https://www.w3.org/TR/webauthn/#verifying-assertion
+ * Facilitated by the user agent, origin binding is implicitly done by the UA
+ * TL;DR: RP provides a challenge (base64 encoded) which is enriched by the UA to a JSON format, then hashed, then concatenated with some data from the authenticator and then signed.
+
 ## Links
 * http://www.browserauth.net/
 * OpenID Connect core spec
