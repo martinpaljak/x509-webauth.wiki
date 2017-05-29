@@ -27,6 +27,12 @@ In fact, the same token format ~~could~~ should be used for Mobile-ID.
 ## Other protocols
 Challenge-response, based on PKI, with various "assertion serialisation formats".
 
+### Banklink
+ * Specification https://partners.lhv.ee/en/banklink/#authentication-queries
+ * Request HTTP POST https://partners.lhv.ee/en/banklink/#authentication-query-4012-replacing-query-4002-
+ * Response HTTP POST https://partners.lhv.ee/en/banklink/#response-query-3013
+ * TL;DR: RP gives a nonce (up to 50 bytes) and the response from the bank (TTP) will contain user information and nonce, signed by the bank. 
+
 ### Mobile ID
  * Overview http://sk-eid.github.io/dds-documentation/api/api_docs/#authentication-api
  * Request http://sk-eid.github.io/dds-documentation/api/api_docs/#query
