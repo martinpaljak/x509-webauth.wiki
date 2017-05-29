@@ -28,6 +28,7 @@ In fact, the same token format ~~could~~ should be used for Mobile-ID.
 Challenge-response, based on PKI, with various "assertion serialisation formats".
 
 ### Banklink
+ * NOTE: Not really a PKI based challenge-response, but included here for legacy reasons
  * Specification https://partners.lhv.ee/en/banklink/#authentication-queries
  * Request HTTP POST https://partners.lhv.ee/en/banklink/#authentication-query-4012-replacing-query-4002-
  * Response HTTP POST https://partners.lhv.ee/en/banklink/#response-query-3013
