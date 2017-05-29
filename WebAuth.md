@@ -31,7 +31,7 @@ Challenge-response, based on PKI, with various "assertion serialisation formats"
  * Specification https://partners.lhv.ee/en/banklink/#authentication-queries
  * Request HTTP POST https://partners.lhv.ee/en/banklink/#authentication-query-4012-replacing-query-4002-
  * Response HTTP POST https://partners.lhv.ee/en/banklink/#response-query-3013
- * TL;DR: RP gives a nonce (up to 50 bytes) and the response from the bank (TTP) will contain user information and nonce, signed by the bank. 
+ * TL;DR: RP gives a nonce (up to 50 bytes) and the response from the bank (TTP) will contain user information and nonce, signed by the bank. No client key related information involved in the response, except VK_TOKEN == 1 (for ID-card) or 2 (for Mobile ID)
 
 ### Mobile ID
  * Overview http://sk-eid.github.io/dds-documentation/api/api_docs/#authentication-api
