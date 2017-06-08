@@ -53,8 +53,8 @@ webeid.authenticate('NONCEVALUE'); // returns a Promise
 * Remark about `"iss"`: TBS, ~~`https://self-issued.me` for OpenID compatibility?~~
 * Remark about `"exp"`: recommended value is 5 minutes. Care must be taken with TZ and clock skew of client machines
 * Remark about `"iat"`: the time of the claim MUST NOT be trusted.
-* Remark about `"sub"`: TBS, the value is informative and MUST NOT be used for authentication purposes, actual vetted identity is signed by certificate issuer and MUST be extracted from the certificate subject. SHOULD be `base64url(sha256(der(x5c[0])))`
-* Remark about `"aud"`: the origin of the website that initiated the authentication request. MUST be validated by consumer. MUST be the full origin with path (TBS, depends on WebExtensions postMessage source), UI SHOULD display the full path but MAY only use the origin part (domain)
+* Remark about `"sub"`: TBS, the value is informative and MUST NOT be used for authentication purposes, actual vetted identity is signed by certificate issuer and MUST be extracted from the certificate subject. SHOULD be `base64url(sha256(der(x5c[0])))` or CommonName of the certificate
+* Remark about `"aud"`: the origin of the website that initiated the authentication request. MUST be validated by consumer. UI SHOULD display the full path but MAY only use the origin part (domain)
 
 ## Security considerations
 ## Privacy considerations
