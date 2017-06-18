@@ -61,6 +61,7 @@ Challenge-response, based on PKI, with various "assertion serialisation formats"
   * http://openid.net/specs/openid-connect-core-1_0.html#IDToken
   * http://openid.net/specs/openid-connect-core-1_0.html#SelfIssued
 * http://webpki.org/papers/PKI/webauth.pdf
+* eIDAS SAML2.0 based message format https://joinup.ec.europa.eu/sites/default/files/eidas_message_format_v1.0.pdf
 * [RFC 7519](https://tools.ietf.org/html/rfc7519)
 * [RFC 7800](https://tools.ietf.org/html/rfc7800)
 * https://www.w3.org/2012/webcrypto/webcrypto-next-workshop/papers/webcrypto2014_submission_8.pdf
