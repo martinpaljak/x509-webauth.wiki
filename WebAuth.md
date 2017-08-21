@@ -55,6 +55,9 @@ Challenge-response, based on PKI, with various "assertion serialisation formats"
  * Facilitated by the user agent, origin binding is implicitly done by the UA
  * TL;DR: RP provides a challenge (base64 encoded) which is enriched by the UA to a JSON format, then hashed, then concatenated with some data from the authenticator and then signed.
 
+### SignWise, isign.io etc
+ * undefined raw access to authentication key for signing something.
+
 ## Links
 * http://www.browserauth.net/
 * OpenID Connect core spec
